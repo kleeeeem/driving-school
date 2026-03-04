@@ -102,6 +102,24 @@
             </div>
         </div>
     </footer>
+<script>
+    const btn = document.getElementById('menu-btn');
+    const closeBtn = document.getElementById('close-menu');
+    const menu = document.getElementById('mobile-menu');
+    const links = document.querySelectorAll('.mobile-link');
 
+    function toggleMenu() {
+        menu.classList.toggle('hidden');
+        document.body.classList.toggle('overflow-hidden'); // Чтобы страница не крутилась под меню
+    }
+
+    btn.addEventListener('click', toggleMenu);
+    closeBtn.addEventListener('click', toggleMenu);
+    
+    // Закрываем меню при клике на любую ссылку
+    links.forEach(link => {
+        link.addEventListener('click', toggleMenu);
+    });
+</script>
 </body>
 </html>
