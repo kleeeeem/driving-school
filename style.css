@@ -1,0 +1,26 @@
+.body { 
+    font-family: 'Inter', sans-serif; 
+}
+.h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+/*красный полукруг */
+.hero-bg {
+    background: radial-gradient(circle at 100% 50%, #ee3124 0%, #ee3124 50%, transparent 50.5%);
+}
+@media (max-width: 768px) {
+    .hero-bg { background: #ee3124; }
+}
+    .card-hover:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+.html {
+    scroll-behavior: smooth;
+}
+/* Компенсация высоты шапки, чтобы заголовок не прятался под меню */
+.section {
+    scroll-margin-top: 80px; 
+}
+/* Пример для центральной карточки */
+.card-optimal {
+    transition: transform 0.3s ease; /* Плавность движения */
+}
+.card-optimal:hover {
+    transform: translateY(-10px); /* Подпрыгивание вверх на 10 пикселей */
+}

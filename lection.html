@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Инструктор по вождению | Обучение с нуля</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-slate-900">
+
+    <!-- Навигация -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-sm border-b">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            
+            <!-- Логотип-ссылка -->
+            <a href="index.html" class="block hover:opacity-80 transition">
+                <div class="flex flex-col leading-none">
+                    <span class="text-2xl font-extrabold text-[#ee3124]">простоВождение</span>
+                    <span class="text-[10px] tracking-widest uppercase text-slate-500">Автоинструктор</span>
+                </div>
+            </a>
+
+            <!-- Меню -->
+            <div class="hidden md:flex space-x-8 font-bold text-sm uppercase tracking-wider">
+                <a href="#packages" class="hover:text-[#ee3124] transition">Пакеты</a>
+                <a href="#courses" class="hover:text-[#ee3124] transition">Лекции</a>
+                <a href="instructor.html" class="hover:text-[#ee3124] transition">Инструкторы</a>
+                <a href="#materials" class="hover:text-[#ee3124] transition">Методички</a>
+            </div>
+
+            <!-- Телефон -->
+            <a href="tel:+79818067071" class="font-bold">+7 (981) 806-70-71</a>
+        </div>
+    </nav>
+
+
+    <!-- Заголовок страницы -->
+    <header class="relative pt-32 pb-16 bg-white overflow-hidden">
+        <div class="absolute inset-0 bg-circle"></div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10 text-center">
+            <h1 class="text-5xl md:text-7xl font-black uppercase italic leading-tight mb-10">
+                Видео-<span class="text-[#ee3124]">лекции</span>
+            </h1>
+            <p class="text-slate-500 text-sm md:text-base max-w-2xl leading-relaxed font-medium mx-auto">
+                Разбираем самые сложные моменты вождения по косточкам. Смотри в любое время, учись на чужих ошибках и сдавай экзамен с первого раза.
+            </p>
+        </div>
+    </header>
+
+    <!-- Каталог лекций -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Лекция 1 -->
+                <div class="bg-white rounded-[40px] overflow-hidden shadow-sm border border-slate-100 flex flex-col hover:shadow-xl transition-shadow duration-300">
+                    <div class="aspect-video bg-slate-200 relative overflow-hidden group">
+                        <!-- Заглушка видео/Превью -->
+                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                            <span class="bg-white text-black p-4 rounded-full font-bold">Preview</span>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-[#ee3124] text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Популярно</div>
+                        <img src="https://images.unsplash.com" alt="Парковка" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-black leading-tight uppercase">Параллельная парковка 2.0</h3>
+                            <span class="text-[#ee3124] font-black text-xl">990₽</span>
+                        </div>
+                        <p class="text-slate-500 text-sm mb-6 flex-grow">
+                            Разбор всех видов парковки: от классической до заезда в "гараж" под углом. Авторские ориентиры, которые не дают в автошколах.
+                        </p>
+                        <div class="flex items-center text-xs font-bold text-slate-400 gap-4 mb-6 uppercase tracking-wider">
+                            <span>⏱ 45 минут</span>
+                            <span>📶 Для всех</span>
+                        </div>
+                        <button class="w-full bg-slate-900 text-white py-4 rounded-2xl font-bold uppercase text-xs tracking-widest hover:bg-[#ee3124] transition shadow-lg">Купить лекцию</button>
+                    </div>
+                </div>
+
+                <!-- Лекция 2 -->
+                <div class="bg-white rounded-[40px] overflow-hidden shadow-sm border border-slate-100 flex flex-col hover:shadow-xl transition-shadow duration-300">
+                    <div class="aspect-video bg-slate-200 relative">
+                        <img src="https://images.unsplash.com" alt="Перекрестки" class="w-full h-full object-cover opacity-80">
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-black leading-tight uppercase">Страх перекрестков</h3>
+                            <span class="text-[#ee3124] font-black text-xl">1 200₽</span>
+                        </div>
+                        <p class="text-slate-500 text-sm mb-6 flex-grow">
+                            Как перестать бояться левых поворотов и кругового движения. Приоритеты, мертвые зоны и как читать намерения других водителей.
+                        </p>
+                        <div class="flex items-center text-xs font-bold text-slate-400 gap-4 mb-6 uppercase tracking-wider">
+                            <span>⏱ 60 минут</span>
+                            <span>📶 Новичкам</span>
+                        </div>
+                        <button class="w-full bg-slate-900 text-white py-4 rounded-2xl font-bold uppercase text-xs tracking-widest hover:bg-[#ee3124] transition shadow-lg">Купить лекцию</button>
+                    </div>
+                </div>
+
+                <!-- Лекция 3 (Скоро) -->
+                <div class="bg-slate-100 rounded-[40px] p-8 border-2 border-dashed border-slate-200 flex flex-col items-center justify-center text-center opacity-70">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-2xl mb-4 shadow-sm">⏳</div>
+                    <h3 class="text-lg font-bold text-slate-400 uppercase">Новая лекция скоро</h3>
+                    <p class="text-sm text-slate-400 mt-2 italic">Готовим разбор "Сдача экзамена в ГИБДД: психологический настрой"</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер (такой же как на главной) -->
+    <footer class="bg-slate-900 text-white py-16 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-8 md:mb-0">
+                <span class="text-3xl font-extrabold text-[#ee3124]">простоВождение</span>
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="text-slate-400 hover:text-white transition">Telegram</a>
+                <a href="#" class="text-slate-400 hover:text-white transition">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Инструктор по вождению | Обучение с нуля</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-slate-900">
+
+    <!-- Навигация -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-sm border-b">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            
+            <!-- Логотип-ссылка -->
+            <a href="index.html" class="block hover:opacity-80 transition">
+                <div class="flex flex-col leading-none">
+                    <span class="text-2xl font-extrabold text-[#ee3124]">простоВождение</span>
+                    <span class="text-[10px] tracking-widest uppercase text-slate-500">Автоинструктор</span>
+                </div>
+            </a>
+
+            <!-- Меню -->
+            <div class="hidden md:flex space-x-8 font-bold text-sm uppercase tracking-wider">
+                <a href="#packages" class="hover:text-[#ee3124] transition">Пакеты</a>
+                <a href="lection.html" class="hover:text-[#ee3124] transition">Лекции</a>
+                <a href="instructor.html" class="hover:text-[#ee3124] transition">Инструкторы</a>
+                <a href="#materials" class="hover:text-[#ee3124] transition">Методички</a>
+            </div>
+
+            <!-- Телефон -->
+            <a href="tel:+79818067071" class="font-bold">+7 (981) 806-70-71</a>
+        </div>
+    </nav>
+
+
+    <!-- Главный блок (Hero) -->
+    <section class="relative min-h-[90vh] flex items-center overflow-hidden pt-20">
+        <div class="absolute inset-0 hero-bg opacity-10 md:opacity-100 md:left-1/2"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 w-full grid md:grid-cols-2 items-center relative z-10">
+            <div>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+                    Стань водителем <br><span class="text-[#ee3124]">легко и быстро</span>
+                </h1>
+                <p class="text-xl text-slate-600 mb-10 max-w-md">
+                    Права категории B, обучение с нуля и восстановление навыков вождения.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button class="bg-[#ee3124] text-white px-10 py-5 rounded-full font-bold uppercase tracking-widest shadow-xl hover:bg-red-700 transition">Записаться</button>
+                    <button class="border-2 border-slate-200 px-10 py-5 rounded-full font-bold uppercase tracking-widest hover:bg-slate-50 transition">Консультация</button>
+                </div>
+            </div>
+            <div class="relative mt-12 md:mt-0">
+                <!-- Здесь будет фото авто -->
+                <img src="https://i.ibb.co" alt="Учебный автомобиль" class="w-full h-auto drop-shadow-2xl z-20 relative transform md:scale-125">
+            </div>
+        </div>
+    </section>
+
+    <!-- Пакеты обучения -->
+    <section id="packages" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-16 text-center italic uppercase">Выберите свой пакет</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Пакет 1 -->
+                <div class="bg-white p-10 rounded-[40px] shadow-sm border card-hover">
+                    <h3 class="text-2xl font-bold mb-4">С нуля</h3>
+                    <p class="text-slate-500 mb-6">Полный курс: от площадки до города. 25 занятий.</p>
+                    <div class="text-4xl font-black mb-8">45 000 ₽</div>
+                    <ul class="space-y-3 mb-10 text-sm italic">
+                        <li>✓ ПДД в подарок</li>
+                        <li>✓ Сопровождение в ГИБДД</li>
+                        <li>✓ Гибкий график</li>
+                    </ul>
+                    <button class="w-full py-4 border-2 border-[#ee3124] text-[#ee3124] font-bold rounded-full hover:bg-[#ee3124] hover:text-white transition uppercase">Выбрать</button>
+                </div>
+                <!-- Пакет 2 (Акцентный) -->
+                <div class="bg-[#ee3124] p-10 rounded-[40px] shadow-2xl text-white transform md:-translate-y-4 hover:-translate-y-8 transition-transform duration-300 relative overflow-hidden">    
+
+                    <div class="absolute top-4 right-8 text-white/20 text-6xl font-bold">TOP</div>
+                    <h3 class="text-2xl font-bold mb-4">Оптимальный</h3>
+                    <p class="opacity-80 mb-6">15 занятий. Идеально для тех, кто уже что-то умеет.</p>
+                    <div class="text-4xl font-black mb-8">30 000 ₽</div>
+                    <button class="w-full py-4 bg-white text-[#ee3124] font-bold rounded-full hover:bg-slate-100 transition uppercase">Записаться</button>
+                </div>
+                <!-- Пакет 3 -->
+                <div class="bg-white p-10 rounded-[40px] shadow-sm border card-hover">
+                    <h3 class="text-2xl font-bold mb-4">Разовый</h3>
+                    <p class="text-slate-500 mb-6">Отработка конкретных маршрутов или парковки.</p>
+                    <div class="text-4xl font-black mb-8">2 500 ₽</div>
+                    <button class="w-full py-4 border-2 border-slate-200 font-bold rounded-full hover:bg-slate-100 transition uppercase">Взять урок</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Лекция и Методичка -->
+    <section id="courses" class="py-24">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16">
+            <div>
+                <h2 class="text-3xl font-bold mb-8 uppercase italic border-l-8 border-[#ee3124] pl-6">Видео-лекции</h2>
+                <div class="space-y-6">
+                    <a href="https://rutube.ru" target="_blank" class="text-decoration-none">
+                        <div class="flex items-center p-4 bg-white rounded-2xl border hover:shadow-md transition cursor-pointer">
+                        <div class="w-16 h-16 bg-slate-100 rounded-xl flex items-center justify-center mr-6 text-2xl">📺</div>
+                        <div>
+                            <h4 class="font-bold text-lg">Параллельная парковка 2.0</h4>
+                            <p class="text-sm text-slate-500">Пошаговая видео-инструкция</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+            <div id="materials">
+            <h2 class="text-3xl font-bold mb-8 uppercase italic border-l-8 border-slate-900 pl-6">Методички (PDF)</h2>
+                <div class="space-y-6">
+                    <a href="https://disk.yandex.ru/d/jf0W69-97WheQQ" target="_blank" class="text-decoration-none">
+                    <div class="flex items-center p-4 bg-white rounded-2xl border hover:shadow-md transition cursor-pointer">
+                        <div class="w-16 h-16 bg-slate-100 rounded-xl flex items-center justify-center mr-6 text-2xl">📄</div>
+                        <div>
+                            <h4 class="font-bold text-lg">Чек-лист: перед выездом в город</h4>
+                            <p class="text-sm text-slate-500">Проверь эти 9 пунктов, чтоб не поймать штраф</p>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="bg-slate-900 text-white py-20 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-10 md:mb-0">
+                <span class="text-3xl font-extrabold text-[#ee3124]">prostoAUTO</span>
+                <p class="text-slate-500 mt-4 max-w-xs">Профессиональное обучение вождению в СПб и области.</p>
+            </div>
+            <div class="text-center md:text-right">
+                <p class="text-2xl font-bold mb-4">+7 (981) 806-70-71</p>
+                <div class="flex gap-4 justify-center md:justify-end">
+                    <a href="#" class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-[#ee3124] transition">TG</a>
+                    <a href="#" class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-[#ee3124] transition">WA</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

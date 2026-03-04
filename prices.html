@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цены и программы обучения | ProDrive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+        <!-- Навигация -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-xl font-extrabold tracking-tight text-blue-600 uppercase hover:opacity-80 transition">
+                ProDrive
+            </a>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="about.html" class="hover:text-blue-600 transition">Обо мне</a>
+                <a href="prices.html" class="hover:text-blue-600 transition">Цены</a>
+                <a href="contacts.html" class="hover:text-blue-600 transition">Контакты</a>
+            </div>
+            <a href="contacts.html" class="bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition">Записаться</a>
+        </div>
+    </nav>
+
+    <section class="pt-32 py-12 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl font-extrabold mb-12 text-center">Программы обучения</h1>
+
+            <div class="space-y-8">
+                
+                <!-- Разовое -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-200 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <div class="flex justify-between items-start mb-6">
+                        <div>
+                            <h2 class="text-2xl font-bold">Разовое занятие</h2>
+                            <p class="text-slate-500">Вводный урок для оценки навыков</p>
+                        </div>
+                        <div class="text-2xl font-black text-blue-600">1 500 ₽</div>
+                    </div>
+                    <ul class="grid md:grid-cols-2 gap-3 text-slate-600">
+                        <li>• Откатаем основные элементы</li>
+                        <li>• Вспомним правила вождения</li>
+                        <li>• Определим ваши навыки и зоны роста</li>
+                        <li>• Правила каршеринга (по запросу)</li>
+                    </ul>
+                </div>
+
+                <!-- ПРОФИ -->
+                <div class="bg-slate-900 text-white p-8 rounded-3xl shadow-xl border border-blue-500/30 transition-all duration-300 hover:-translate-y-2 hover:shadow-blue-500/20 hover:shadow-2xl">
+                    <div class="flex justify-between items-start mb-6">
+                        <div>
+                            <h2 class="text-2xl font-bold text-blue-400">Пакет ПРОФИ</h2>
+                            <p class="text-slate-400">5 занятий — Для тех, у кого уже есть ВУ</p>
+                        </div>
+                        <div class="text-2xl font-black text-white">7 000 ₽</div>
+                    </div>
+                    <div class="space-y-4 text-sm">
+                        <div class="border-l-2 border-blue-500 pl-4">
+                            <p class="font-bold">Занятие 1: Ознакомительное</p>
+                            <p class="text-slate-400 text-xs">Разбор ваших ежедневных маршрутов, преодоление страхов.</p>
+                        </div>
+                        <div class="border-l-2 border-blue-500 pl-4">
+                            <p class="font-bold">Занятие 2: Интенсив в городе</p>
+                            <p class="text-slate-400 text-xs">Перекрестки, развороты, опережения, работа в плотном потоке.</p>
+                        </div>
+                        <div class="border-l-2 border-blue-500 pl-4">
+                            <p class="font-bold">Занятие 3: Автомагистраль</p>
+                            <p class="text-slate-400 text-xs">Скоростной режим до 130 км/час, перестроения на скорости.</p>
+                        </div>
+                        <div class="border-l-2 border-blue-500 pl-4">
+                            <p class="font-bold">Занятие 4: Парковка + Город</p>
+                            <p class="text-slate-400 text-xs">Параллельная парковка и бокс в реальных условиях.</p>
+                        </div>
+                        <div class="border-l-2 border-blue-500 pl-4">
+                            <p class="font-bold">Занятие 5: Рандомный маршрут</p>
+                            <p class="text-slate-400 text-xs">Самостоятельная ориентация по знакам и светофорам.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- МАМА-РУЛИТ -->
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-200 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <div class="flex justify-between items-start mb-6">
+                        <div>
+                            <h2 class="text-2xl font-bold">Мама-рулит</h2>
+                            <p class="text-slate-500">5 занятий — Уверенность и лайфхаки</p>
+                        </div>
+                        <div class="text-2xl font-black text-blue-600">6 000 ₽</div>
+                    </div>
+                    <ul class="grid md:grid-cols-2 gap-3 text-slate-600">
+                        <li>• Движение по вашим маршрутам (дом-сад-работа)</li>
+                        <li>• Парковка в узких дворах (параллельная, бокс)</li>
+                        <li>• Поездка в центр города без страха</li>
+                        <li>• Контраварийная подготовка (база)</li>
+                        <li>• Чтение дороги и навигация</li>
+                    </ul>
+                </div>
+
+
+                <!-- ЭКЗАМЕН -->
+                <div class="bg-blue-50 p-8 rounded-3xl border-2 border-blue-200 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <div class="flex justify-between items-start mb-6">
+                        <div>
+                            <h2 class="text-2xl font-bold">Экзамен на отлично</h2>
+                            <p class="text-slate-500">5 занятий — Подготовка в ГИБДД (Спб)</p>
+                        </div>
+                        <div class="text-2xl font-black text-blue-700">10 000 ₽</div>
+                    </div>
+                    <div class="space-y-4 text-sm">
+                        <p>• <strong>Занятие 1:</strong> Авторские лайфхаки по теории.</p>
+                        <p>• <strong>Занятие 2-3:</strong> Элементы по экзаменационному листу.</p>
+                        <p>• <strong>Занятие 4-5:</strong> Реальные экзаменационные маршруты СПб.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-12 text-center">
+                <a href="https://wa.me" class="inline-block bg-blue-600 text-white px-10 py-4 rounded-2xl font-bold text-lg hover:bg-blue-700 transition shadow-xl">Забронировать время</a>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
