@@ -1,26 +1,327 @@
-.body { 
-    font-family: 'Inter', sans-serif; 
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-.h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
-/*красный полукруг */
-.hero-bg {
-    background: radial-gradient(circle at 100% 50%, #ee3124 0%, #ee3124 50%, transparent 50.5%);
+
+.hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1) !important;
 }
-@media (max-width: 768px) {
-    .hero-bg { background: #ee3124; }
+
+.bg-danger.hover-lift:hover {
+    box-shadow: 0 15px 30px rgba(220, 53, 69, 0.3) !important;
 }
-    .card-hover:hover { transform: translateY(-5px); transition: all 0.3s ease; }
-.html {
-    scroll-behavior: smooth;
+
+.position-relative {
+    position: relative;
 }
-/* Компенсация высоты шапки, чтобы заголовок не прятался под меню */
-.section {
-    scroll-margin-top: 80px; 
+
+.hero-wrapper {
+  position: relative;
+  min-height: 450px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start; /* машинка прижата к верху */
+  overflow: visible; /* важно - чтобы круг не обрезался */
 }
-/* Пример для центральной карточки */
-.card-optimal {
-    transition: transform 0.3s ease; /* Плавность движения */
+
+.hero-bg-circle {
+  position: absolute;
+  top: -10px; /* настройте под ваш скрин */
+  right: -250px; /* настройте под ваш скрин */
+  width: 110%; /* круг может быть больше родителя */
+  max-width: none;
+  z-index: 1;
 }
-.card-optimal:hover {
-    transform: translateY(-10px); /* Подпрыгивание вверх на 10 пикселей */
+
+.hero-wrapper img:last-child {
+  position: relative;
+  z-index: 2;
+  width: 90%; /* размер машинки */
+  margin-top: -15px; /* подъем для наложения на круг */
+  margin-right: -150px; /* отступ от правого края */
 }
+
+/* Lectures cards styles (replaces Tailwind styling) */
+.lectures-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .lectures-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1024px) {
+  .lectures-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+.lecture-card {
+  background: #ffffff;
+  border: 1px solid #f1f5f9;
+  border-radius: 40px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow .25s ease, transform .25s ease;
+}
+.lecture-card:hover { box-shadow: 0 18px 40px rgba(2,6,23,0.08); transform: translateY(-6px); }
+
+.lecture-media { position: relative; background: #e2e8f0; padding-top: 56.25%; overflow: hidden; }
+.lecture-media .media-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.media-overlay { position: absolute; inset: 0; display:flex; align-items:center; justify-content:center; background: rgba(0,0,0,0.35); opacity:0; transition: opacity .18s ease; }
+.lecture-media:hover .media-overlay { opacity: 1; }
+.preview-label { background:#ffffff; color:#000; padding:10px 14px; border-radius:999px; font-weight:700; }
+
+.lecture-badge { position:absolute; top:12px; right:12px; background:#ee3124; color:#fff; padding:6px 10px; border-radius:999px; font-size:12px; font-weight:700; text-transform:uppercase; }
+
+.lecture-body { padding: 28px; display:flex; flex-direction:column; gap:12px; flex-grow:1; }
+.lecture-body h3 { font-size:18px; font-weight:900; text-transform:uppercase; margin:0; }
+.lecture-body p { color:#64748b; margin:0 0 8px 0; font-size:14px; }
+.lecture-meta { color:#94a3b8; font-weight:700; font-size:12px; display:flex; gap:12px; text-transform:uppercase; }
+.price { color:#ee3124; font-weight:900; font-size:18px; }
+.buy-btn { background:#0f172a; color:#fff; padding:14px 18px; border-radius:16px; font-weight:900; text-transform:uppercase; font-size:12px; border:none; cursor:pointer; margin-top:8px; }
+.buy-btn:hover { background:#ee3124; }
+
+.lecture-soon { background:#f1f5f9; border-radius:40px; padding:28px; border:2px dashed #e6eef8; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:12px; opacity:0.85; text-align:center; }
+.lecture-soon .soon-icon { width:64px; height:64px; background:#fff; border-radius:999px; display:flex; align-items:center; justify-content:center; font-size:28px; box-shadow:0 6px 18px rgba(2,6,23,0.06); }
+
+/* Page header spacing to avoid overlap with fixed navbar */
+.page-header {
+  padding-top: 100px; /* space for fixed navbar */
+  padding-bottom: 64px;
+  background: #ffffff;
+  position: relative;
+}
+
+/* Accent color replacement for Tailwind text-[#ee3124] */
+.accent { color: #ee3124; }
+
+
+
+/* Стили для карусели отзывов */
+        .testimonial-card {
+            background: white;
+            border-radius: 24px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+            margin: 20px 10px;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .testimonial-avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #dc3545;
+        }
+        
+        .testimonial-name {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+        
+        .testimonial-date {
+            font-size: 0.8rem;
+            color: #6c757d;
+        }
+        
+        .testimonial-text {
+            color: #4a5568;
+            line-height: 1.6;
+            margin-top: 15px;
+            font-style: italic;
+        }
+        
+        .testimonial-stars {
+            color: #ffc107;
+            margin-bottom: 15px;
+        }
+        
+        /* Кастомные стрелки карусели */
+        .carousel-control-prev,
+        .carousel-control-next {
+            width: 40px;
+            height: 40px;
+            background: #dc3545;
+            border-radius: 50%;
+            top: 50%;
+            transform: translateY(-50%);
+            opacity: 0.7;
+        }
+        
+        .carousel-control-prev:hover,
+        .carousel-control-next:hover {
+            opacity: 1;
+        }
+        
+        .carousel-control-prev {
+            left: -20px;
+        }
+        
+        .carousel-control-next {
+            right: -20px;
+        }
+        
+        @media (max-width: 768px) {
+            .carousel-control-prev {
+                left: -10px;
+            }
+            .carousel-control-next {
+                right: -10px;
+            }
+        }
+        
+        /* Индикаторы (точки) */
+        .carousel-indicators {
+            bottom: -40px;
+        }
+        
+        .carousel-indicators button {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: #dc3545;
+            opacity: 0.3;
+        }
+        
+        .carousel-indicators button.active {
+            opacity: 1;
+        }
+
+        .materials-hero {
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            padding-top: 120px;
+            padding-bottom: 60px;
+        }
+        
+        .material-card {
+            transition: all 0.3s ease;
+            border: 1px solid #e9ecef;
+            border-radius: 24px;
+            overflow: hidden;
+            height: 100%;
+        }
+        
+        .material-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.08);
+        }
+        
+        .material-icon {
+            width: 80px;
+            height: 80px;
+            background: #fff0ed;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+        }
+        
+        .category-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #f8f9fa;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .free-badge {
+            background: #dc3545;
+            color: white;
+        }
+        
+        .download-btn {
+            background: #0f172a;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .download-btn:hover {
+            background: #dc3545;
+            transform: translateY(-2px);
+            color: white;
+        }
+        
+        .free-btn {
+            background: #dc3545;
+        }
+        
+        .free-btn:hover {
+            background: #bb2d3b;
+        }
+        
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: #dc3545;
+        }
+        
+        .text-center .section-title:after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .popular-ribbon {
+            position: absolute;
+            top: 15px;
+            right: -30px;
+            background: #dc3545;
+            color: white;
+            padding: 5px 30px;
+            transform: rotate(45deg);
+            font-size: 0.7rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        .material-card {
+            position: relative;
+            overflow: hidden;
+        }
+            .hover-telegram {
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+    .hover-telegram:hover {
+        background-color: #26A5E4 !important;
+        color: white !important;
+        transform: translateX(3px);
+    }
+    .hover-telegram:hover svg:first-child {
+        transform: scale(1.05);
+    }
+    .hover-telegram:hover span {
+        color: white !important;
+    }
+
+
+

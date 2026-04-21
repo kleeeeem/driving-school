@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> простоВождение | Методички</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-md fixed-top bg-white border-bottom py-3">
+        <div class="container">
+            <!-- Логотип -->
+            <a class="navbar-brand d-flex flex-column" href="index.html">
+                <span class="fs-3 fw-bold text-danger">простоВождение</span>
+                <small class="text-secondary text-uppercase" style="font-size: 0.6rem; letter-spacing: 0.1em;">Автоинструктор</small>
+            </a>
+
+            <!-- Кнопка-бургер  -->
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Ссылки и телефон  -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto align-items-center text-uppercase fw-bold small flex-row gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="index.html#packages">
+                            Пакеты
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="lections.html">
+                            База знаний
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="about.html">
+                            Обо мне
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="materials.html">
+                            Методички
+                        </a>
+                    </li>
+                    <li class="nav-item d-md-none">
+                        <a class="nav-link" href="tel:+79818067071">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24" style="margin-right: 8px;">
+                                <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            Позвонить
+                        </a>
+                    </li>
+                </ul>
+                
+
+    
+                <!-- Мобильное меню (полноэкранное) -->
+                <div class="d-md-none position-fixed top-0 start-0 w-100 h-100 bg-white" style="z-index: 9999;">
+                    <div class="d-flex flex-column justify-content-center align-items-center h-100">
+                        <ul class="list-unstyled text-center">
+                            <li class="mb-4">
+                                <a href="index.html#packages" class="text-dark text-uppercase fw-bold text-decoration-none fst-italic" style="font-size: 2rem;">ПАКЕТЫ</a>
+                            </li>
+                            <li class="mb-4">
+                                <a href="lections.html" class="text-dark text-uppercase fw-bold text-decoration-none fst-italic" style="font-size: 2rem;">База знаний</a>
+                            </li>
+                            <li class="mb-4">
+                                <a href="about.html" class="text-dark text-uppercase fw-bold text-decoration-none fst-italic" style="font-size: 2rem;">ОБО МНЕ</a>
+                            </li>
+                            <li class="mb-4">
+                                <a href="materials.html" class="text-dark text-uppercase fw-bold text-decoration-none fst-italic" style="font-size: 2rem;">МЕТОДИЧКИ</a>
+                            </li>
+                            <li class="mt-5">
+                                <button class="btn btn-link text-dark text-uppercase fw-bold text-decoration-none p-0 fst-italic" style="font-size: 1.2rem; letter-spacing: 0.1em;" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                                    ЗАКРЫТЬ ✕
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="tel:+79818067071" class="btn btn-link text-dark fw-bold text-decoration-none d-none d-md-block ms-3">
+                    +7 (981) 806 70 71
+                </a>
+            </div>
+        </div>
+    </nav>
+
+<section class="materials-hero">
+        <div class="container text-center">
+            <h1 class="display-3 fw-bold fst-italic text-uppercase mb-4">
+                Методические <span class="text-danger">материалы</span>
+            </h1>
+            <p class="lead text-secondary mx-auto" style="max-width: 700px;">
+                Скачайте полезные руководства, чек-листы и памятки для уверенного вождения. Все материалы подготовлены профессиональными инструкторами.
+            </p>
+        </div>
+    </section>
+
+    <!-- Основной контент -->
+    <section class="py-5">
+        <div class="container">
+            <!-- Категории -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <div class="d-flex flex-wrap justify-content-center gap-2">
+                        <button class="btn btn-outline-danger rounded-pill px-4 active-filter" data-category="all">Все</button>
+                        <button class="btn btn-outline-secondary rounded-pill px-4" data-category="checklist">Чек-листы</button>
+                        <button class="btn btn-outline-secondary rounded-pill px-4" data-category="guide">Руководства</button>
+                        <button class="btn btn-outline-secondary rounded-pill px-4" data-category="pdd">ПДД</button>
+                        <button class="btn btn-outline-secondary rounded-pill px-4" data-category="free">Бесплатные</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Список методичек -->
+            <div class="row g-4" id="materials-list">
+                
+                <!-- БЕСПЛАТНАЯ МЕТОДИЧКА - Чек-лист перед выездом (ВЫДЕЛЕНА) -->
+                <div class="col-md-6 col-lg-4 material-item" data-category="checklist free">
+                    <div class="material-card bg-white p-4 h-100" style="border: 2px solid #dc3545;">
+                        <div style="position: absolute; top: 20px; right: 20px;">
+                            <span class="badge bg-danger px-3 py-2 rounded-pill">🎁 Бесплатно</span>
+                        </div>
+                        <div class="material-icon mb-4">
+                            📋
+                        </div>
+                        <span class="category-badge mb-3">Чек-лист • Бесплатно</span>
+                        <h3 class="h5 fw-bold mb-3">Чек-лист: перед выездом в город</h3>
+                        <p class="text-secondary small mb-4">
+                            ✅ Проверь эти 9 пунктов, чтобы не поймать штраф и быть уверенным на дороге.<br>
+                            📌 Настройка зеркал<br>
+                            📌 Ремни безопасности<br>
+                            📌 Проверка света<br>
+                            📌 Документы<br>
+                            📌 И многое другое...
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="text-muted small">Бесплатно</span>
+                            <a href="https://disk.yandex.ru/d/jf0W69-97WheQQ" target="_blank" class="download-btn free-btn">
+                                Получить бесплатно
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Методичка 2 - Ловушки водителя -->
+                <div class="col-md-6 col-lg-4 material-item" data-category="checklist">
+                    <div class="material-card bg-white p-4 h-100">
+                        <div style="position: absolute; top: 20px; right: 20px;">
+                            <span class="badge bg-danger px-3 py-2 rounded-pill">🔥 Ограниченное предложение</span>
+                        </div>
+                        <div class="material-icon mb-4">
+                            🅿️
+                        </div>
+                        <span class="category-badge mb-3">Чек-лист</span>
+                        <h3 class="h5 fw-bold mb-3">Ловушки водителя: за что получают штрафы</h3>
+                        <p class="text-secondary small mb-4">
+                            Штрафы получают даже те, кто все знают. Кажется - ничего страшного, а потом минус  3000 ₽ 😢
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="text-muted small">По цене чашки кофе</span>
+                            <a href="https://t.me/prostoavtoo/217" target="_blank" class="download-btn">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+                                </svg>
+                                Купить за 199 ₽
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Методичка 3 - Руководство по парковке -->
+                <div class="col-md-6 col-lg-4 material-item" data-category="guide">
+                    <div class="material-card bg-white p-4 h-100">
+                        <div class="material-icon mb-4">
+                            🅿️
+                        </div>
+                        <span class="category-badge mb-3">Руководство</span>
+                        <h3 class="h5 fw-bold mb-3">Параллельная парковка: пошаговая инструкция</h3>
+                        <p class="text-secondary small mb-4">
+                            Простая схема парковки между двумя автомобилями. С иллюстрациями и советами. Пошаговый алгоритм с ориентирами.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <a href="#" class="download-btn" onclick="alert('Методичка скоро будет доступна. Подпишитесь на рассылку, чтобы не пропустить!')">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+                                </svg>
+                                Предзаказ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Методичка 4 - ПДД изменения -->
+                <div class="col-md-6 col-lg-4 material-item" data-category="pdd">
+                    <div class="material-card bg-white p-4 h-100">
+                        <div class="material-icon mb-4">
+                            🚦
+                        </div>
+                        <span class="category-badge mb-3">ПДД</span>
+                        <h3 class="h5 fw-bold mb-3">Главные изменения ПДД 2024</h3>
+                        <p class="text-secondary small mb-4">
+                            Что нового в правилах дорожного движения? Разбор самых важных поправок: штрафы, знаки, разметка.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <a href="#" class="download-btn" onclick="alert('Методичка скоро будет доступна. Подпишитесь на рассылку, чтобы не пропустить!')">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+                                </svg>
+                                Предзаказ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Методичка 5 - Подготовка к экзамену -->
+                <div class="col-md-6 col-lg-4 material-item" data-category="checklist">
+                    <div class="material-card bg-white p-4 h-100">
+                        <div class="material-icon mb-4">
+                            🚗
+                        </div>
+                        <span class="category-badge mb-3">Чек-лист</span>
+                        <h3 class="h5 fw-bold mb-3">Подготовка к экзамену в ГИБДД</h3>
+                        <p class="text-secondary small mb-4">
+                            Что нужно знать и уметь перед сдачей экзамена. Полный список требований и частые ошибки.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <a href="#" class="download-btn" onclick="alert('Методичка скоро будет доступна. Подпишитесь на рассылку, чтобы не пропустить!')">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+                                </svg>
+                                Предзаказ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Методичка 6 - Экономия топлива -->
+                <div class="col-md-6 col-lg-4 material-item" data-category="guide">
+                    <div class="material-card bg-white p-4 h-100">
+                        <div class="material-icon mb-4">
+                            ⛽
+                        </div>
+                        <span class="category-badge mb-3">Руководство</span>
+                        <h3 class="h5 fw-bold mb-3">Как экономить топливо</h3>
+                        <p class="text-secondary small mb-4">
+                            10 простых советов для снижения расхода бензина на 20-30%. Плавный разгон, правильное переключение передач.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <a href="#" class="download-btn" onclick="alert('Методичка скоро будет доступна. Подпишитесь на рассылку, чтобы не пропустить!')">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+                                </svg>
+                                Предзаказ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Методичка 7 - Знаки приоритета -->
+                <div class="col-md-6 col-lg-4 material-item" data-category="pdd">
+                    <div class="material-card bg-white p-4 h-100">
+                        <div class="material-icon mb-4">
+                            🚸
+                        </div>
+                        <span class="category-badge mb-3">ПДД</span>
+                        <h3 class="h5 fw-bold mb-3">Знаки приоритета: таблица и пояснения</h3>
+                        <p class="text-secondary small mb-4">
+                            Все знаки приоритета с картинками и правилами проезда перекрестков. Шпаргалка для экзамена.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <a href="#" class="download-btn" onclick="alert('Методичка скоро будет доступна. Подпишитесь на рассылку, чтобы не пропустить!')">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+                                </svg>
+                                Предзаказ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Методичка 8 - Зимнее вождение (новая) -->
+                <div class="col-md-6 col-lg-4 material-item" data-category="guide">
+                    <div class="material-card bg-white p-4 h-100">
+                        <div class="material-icon mb-4">
+                            ❄️
+                        </div>
+                        <span class="category-badge mb-3">Руководство</span>
+                        <h3 class="h5 fw-bold mb-3">Секреты зимнего вождения</h3>
+                        <p class="text-secondary small mb-4">
+                            Как подготовить авто к зиме, особенности торможения на льду, безопасный занос и экстренное торможение.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <a href="#" class="download-btn" onclick="alert('Методичка скоро будет доступна. Подпишитесь на рассылку, чтобы не пропустить!')">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+                                </svg>
+                                Предзаказ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Методичка 9 - Первая помощь (новая) -->
+                <div class="col-md-6 col-lg-4 material-item" data-category="guide">
+                    <div class="material-card bg-white p-4 h-100">
+                        <div class="material-icon mb-4">
+                            🚑
+                        </div>
+                        <span class="category-badge mb-3">Руководство</span>
+                        <h3 class="h5 fw-bold mb-3">Первая помощь при ДТП</h3>
+                        <p class="text-secondary small mb-4">
+                            Что делать до приезда скорой. Алгоритм действий при различных травмах. Памятка в бардачок.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <a href="#" class="download-btn" onclick="alert('Методичка скоро будет доступна. Подпишитесь на рассылку, чтобы не пропустить!')">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+                                </svg>
+                                Предзаказ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок с подпиской на обновления -->
+    <section class="py-5 bg-light">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="bg-white rounded-4 p-4 p-md-5 shadow-sm">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <h3 class="fw-bold mb-3">
+                                📚 Получите методичку бесплатно!
+                            </h3>
+                            <p class="text-secondary mb-2">
+                                Подпишитесь на рассылку и получите доступ ко методическе. А также эксклюзивные чек-листы и видеоуроки.
+                            </p>
+                            <div class="d-flex align-items-center gap-3 mt-3">
+                                <a href="https://t.me/prostoavtoo" target="_blank" class="text-decoration-none" style="transition: all 0.2s ease;">
+                                    <div class="d-flex align-items-center gap-2 bg-light rounded-pill px-3 py-2 hover-telegram">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" fill="#26A5E4"/>
+                                            <path d="M16.5 8.5L14.2 15.8C14.1 16.1 13.8 16.3 13.5 16.3C13.4 16.3 13.3 16.3 13.2 16.2L10.8 14.2L9.4 15.6C9.2 15.8 9 15.8 8.8 15.8C8.6 15.8 8.4 15.6 8.4 15.4V12.5L7.3 11.4C7.1 11.2 7.1 10.9 7.3 10.7C7.5 10.5 7.8 10.5 8 10.7L15.8 7.2C16.1 7.1 16.4 7.2 16.6 7.4C16.8 7.6 16.9 7.9 16.8 8.2L16.5 8.5Z" fill="white"/>
+                                            <path d="M13.5 16.3L10.8 14.2L9.4 15.6L13.5 16.3Z" fill="#D9D9D9"/>
+                                            <path d="M16.5 8.5L13.5 16.3L10.8 14.2L16.5 8.5Z" fill="#C4C4C4"/>
+                                        </svg>
+                                        <span class="fw-semibold">Telegram-канал</span>
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                                        </svg>
+                                    </div>
+                                </a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Фильтрация методичек по категориям
+        document.querySelectorAll('[data-category]').forEach(button => {
+            button.addEventListener('click', function() {
+                const category = this.getAttribute('data-category');
+                
+                document.querySelectorAll('[data-category]').forEach(btn => {
+                    btn.classList.remove('active-filter', 'btn-danger');
+                    btn.classList.add('btn-outline-secondary');
+                });
+                this.classList.remove('btn-outline-secondary');
+                this.classList.add('active-filter', 'btn-danger');
+                
+                document.querySelectorAll('.material-item').forEach(item => {
+                    const itemCategories = item.getAttribute('data-category');
+                    if (category === 'all' || itemCategories.includes(category)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        const style = document.createElement('style');
+        style.textContent = `
+            .active-filter {
+                background-color: #dc3545 !important;
+                color: white !important;
+                border-color: #dc3545 !important;
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+    
+</body>
+</html>
